@@ -1,0 +1,104 @@
+{
+    "slots": {
+        "Mon_1": "-",
+        "Mon_2": "-",
+        "Mon_3": "Full (Split)",
+        "Mon_4": "Full (Split)",
+        "Mon_5": "Full (Split)",
+        "Mon_6": "Full (Split)",
+        "Mon_7": "Full (Split)",
+        "Tue_1": "-",
+        "Tue_2": "-",
+        "Tue_3": "-",
+        "Tue_4": "-",
+        "Tue_5": "-",
+        "Tue_6": "-",
+        "Tue_7": "-",
+        "Wed_1": "-",
+        "Wed_2": "-",
+        "Wed_3": "Full (Split)",
+        "Wed_4": "Full (Split)",
+        "Wed_5": "Full (Split)",
+        "Wed_6": "Full (Split)",
+        "Wed_7": "Full (Split)",
+        "Thu_1": "-",
+        "Thu_2": "-",
+        "Thu_3": "-",
+        "Thu_4": "-",
+        "Thu_5": "-",
+        "Thu_6": "-",
+        "Thu_7": "-",
+        "Fri_1": "-",
+        "Fri_2": "-",
+        "Fri_3": "-",
+        "Fri_4": "-",
+        "Fri_5": "-",
+        "Fri_6": "-",
+        "Fri_7": "-"
+    },
+    "blocks": [
+        {
+            "target_type": "Year Group",
+            "target": "Year 10",
+            "rule_type": "Subject",
+            "rule_value": "English"
+        },
+        {
+            "target_type": "Year Group",
+            "target": "Year 10",
+            "rule_type": "Subject",
+            "rule_value": "Science"
+        },
+        {
+            "target_type": "Year Group",
+            "target": "Year 10",
+            "rule_type": "Subject",
+            "rule_value": "Maths"
+        },
+        {
+            "target_type": "Year Group",
+            "target": "Year 11",
+            "rule_type": "Subject",
+            "rule_value": "Maths"
+        },
+        {
+            "target_type": "Year Group",
+            "target": "Year 11",
+            "rule_type": "Subject",
+            "rule_value": "English"
+        },
+        {
+            "target_type": "Year Group",
+            "target": "Year 11",
+            "rule_type": "Subject",
+            "rule_value": "Science"
+        }
+    ],
+    "overrides": [
+        {
+            "target": "Group: Percussion Ensemble",
+            "pupil": "Group: Percussion Ensemble",
+            "day": "Wed",
+            "period": "Lunch",
+            "type": "Full Lesson",
+            "anytime": false
+        }
+    ],
+    "instruments": {
+        "Bass": false,
+        "Cello": false,
+        "Clarinet": false,
+        "Drums": true,
+        "Guitar": true,
+        "Keyboard": false,
+        "Percussion": true,
+        "Piano": false,
+        "Production": false,
+        "Saxophone": false,
+        "Singing": false,
+        "Trumpet": false,
+        "Ukulele": false,
+        "Violin": false,
+        "Vocals": false
+    }
+}
