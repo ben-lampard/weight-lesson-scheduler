@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated outputs & automatic backups
+schedules/
+configs/
+Event_*.xlsx
+*_backup.xlsx
+*_backup.json
+*.tmp
