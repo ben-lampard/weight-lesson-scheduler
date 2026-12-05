@@ -35,6 +35,15 @@ Blocks restrict the options the main logic can apply, essentially preventing it 
 A pupil who is falling behind in English can be prevented from missing any English lessons.
 If Year 10 are on a field trip on Wednesday, the user can prevent lessons being scheduled while they are away.
 
+Save/load configs
+
+Once a general configuration is created, users write them into memory as a config file. This saves the chosen days/periods, selected instruments and all manual overrides and block rules. Users can create and re-use custom configurations from one week to the next, and quickly generate schedules for different teachers. 
+
+The drum teacher works Thursday and Friday mornings, so the user creates a config file that selects those days/times, selects drum and percussion lessons, and schedules the Percussion group for a Friday lunchtime lesson.
+
+When this teacher needs to alter their working pattern due to an INSET day, the user retrieves the normal configuration, switches the Friday to a Wednesday instead, but leaves all other settings untouched. 
+
+
 Group management
 
 Many pupils have lessons in groups, and this is supported via the Group Manager function. Pupils are assigned either an Individual Lesson tag or a Group tag, and each tag is given an instrument associated with it. This lets the system know which groups to schedule:
