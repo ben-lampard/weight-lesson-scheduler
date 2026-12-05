@@ -37,7 +37,7 @@ If Year 10 are on a field trip on Wednesday, the user can prevent lessons being 
 
 Save/load configs
 
-Once a general configuration is created, users write them into memory as a config file. This saves the chosen days/periods, selected instruments and all manual overrides and block rules. Users can create and re-use custom configurations from one week to the next, and quickly generate schedules for different teachers. 
+Once a general configuration is created, users save them as a reusable .json file. This saves the chosen days/periods, selected instruments and all manual overrides and block rules. Users can create and re-use custom configurations from one week to the next, and quickly generate schedules for different teachers. 
 
 The drum teacher works Thursday and Friday mornings, so the user creates a config file that selects those days/times, selects drum and percussion lessons, and schedules the Percussion group for a Friday lunchtime lesson.
 
